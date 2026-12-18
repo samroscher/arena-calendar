@@ -8,7 +8,7 @@ BEGIN:VEVENT
 SUMMARY:FC Bayern – Hertha BSC · DFB-Pokal\, Achtelfinale
 DTSTART;TZID="UTC+01:00":20261201T204500
 DTEND;TZID="UTC+01:00":20261201T233000
-DTSTAMP:20261212T052145Z
+DTSTAMP:20261218T172855Z
 UID:2026-2027-fc-bayern-m-nchen-hertha-bsc-dfb-pokal-achtelfinale@arena-sc
  rape
 LOCATION:Allianz Arena\, München
@@ -18,7 +18,7 @@ BEGIN:VEVENT
 SUMMARY:FC Bayern – Paderborn · Bundesliga\, 12. Spieltag
 DTSTART;TZID="UTC+01:00":20261204T203000
 DTEND;TZID="UTC+01:00":20261204T223000
-DTSTAMP:20261212T052145Z
+DTSTAMP:20261218T172855Z
 UID:2026-2027-fc-bayern-m-nchen-sc-paderborn-07-bundesliga-12-spieltag@are
  na-scrape
 LOCATION:Allianz Arena\, München
@@ -28,7 +28,7 @@ BEGIN:VEVENT
 SUMMARY:FC Bayern – Slavia Prag · Champions League\, 6. Spieltag
 DTSTART;TZID="UTC+01:00":20261208T210000
 DTEND;TZID="UTC+01:00":20261208T230000
-DTSTAMP:20261212T052145Z
+DTSTAMP:20261218T172855Z
 UID:2026-2027-fc-bayern-m-nchen-sk-slavia-prag-champions-league-6-spieltag
  @arena-scrape
 LOCATION:Allianz Arena\, München
@@ -38,7 +38,7 @@ BEGIN:VEVENT
 SUMMARY:FC Bayern – Bremen · Bundesliga\, 14. Spieltag
 DTSTART;TZID="UTC+01:00":20261218T203000
 DTEND;TZID="UTC+01:00":20261218T223000
-DTSTAMP:20261212T052145Z
+DTSTAMP:20261218T172855Z
 UID:2026-2027-fc-bayern-m-nchen-sv-werder-bremen-bundesliga-14-spieltag@ar
  ena-scrape
 LOCATION:Allianz Arena\, München
@@ -48,7 +48,7 @@ BEGIN:VEVENT
 SUMMARY:FC Bayern – Leverkusen · Bundesliga\, 16. Spieltag
 DTSTART;TZID="UTC+01:00":20270113T203000
 DTEND;TZID="UTC+01:00":20270113T223000
-DTSTAMP:20261212T052145Z
+DTSTAMP:20261218T172855Z
 UID:2026-2027-fc-bayern-m-nchen-bayer-04-leverkusen-bundesliga-16-spieltag
  @arena-scrape
 LOCATION:Allianz Arena\, München
@@ -58,40 +58,27 @@ BEGIN:VEVENT
 SUMMARY:FC Bayern – Betis Sevilla · Champions League\, 8. Spieltag
 DTSTART;TZID="UTC+01:00":20270127T210000
 DTEND;TZID="UTC+01:00":20270127T230000
-DTSTAMP:20261212T052145Z
+DTSTAMP:20261218T172855Z
 UID:2026-2027-fc-bayern-m-nchen-betis-sevilla-champions-league-8-spieltag@
  arena-scrape
 LOCATION:Allianz Arena\, München
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[Zeit vorläufig] FC Bayern – Schalke · Bundesliga\, 19. Spielt
- ag
-DTSTART:20270129T000000
-DTEND:20270129T020000
-DTSTAMP:20261212T052145Z
-UID:2026-2027-fc-bayern-m-nchen-fc-schalke-04-bundesliga-19-spieltag@arena
- -scrape
-LOCATION:Allianz Arena\, München
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[Zeit vorläufig] FC Bayern – Elversberg · Bundesliga\, 20. Spi
- eltag
-DTSTART:20270205T000000
-DTEND:20270205T020000
-DTSTAMP:20261212T052145Z
+SUMMARY:FC Bayern – Elversberg · Bundesliga\, 20. Spieltag
+DTSTART;TZID="UTC+01:00":20270207T153000
+DTEND;TZID="UTC+01:00":20270207T173000
+DTSTAMP:20261218T172855Z
 UID:2026-2027-fc-bayern-m-nchen-sv-07-elversberg-bundesliga-20-spieltag@ar
  ena-scrape
 LOCATION:Allianz Arena\, München
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[Zeit vorläufig] FC Bayern – Augsburg · Bundesliga\, 22. Spiel
- tag
-DTSTART:20270219T000000
-DTEND:20270219T020000
-DTSTAMP:20261212T052145Z
+SUMMARY:FC Bayern – Augsburg · Bundesliga\, 22. Spieltag
+DTSTART;TZID="UTC+01:00":20270220T153000
+DTEND;TZID="UTC+01:00":20270220T173000
+DTSTAMP:20261218T172855Z
 UID:2026-2027-fc-bayern-m-nchen-fc-augsburg-bundesliga-22-spieltag@arena-s
  crape
 LOCATION:Allianz Arena\, München
